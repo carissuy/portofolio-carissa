@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carissa Putri Maharani | Portfolio</title>
+  <meta name="description" content="Portfolio profesional mahasiswa Sistem Informasi - Carissa Putri Maharani" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eff8ff',
+              100: '#dbeeff',
+              200: '#bfe0ff',
+              300: '#8ec8ff',
+              400: '#67abff',
+              500: '#3f8fff',
+              600: '#2f74e8',
+              700: '#285dcc',
+              800: '#234aa2',
+              900: '#1e3f82'
+            }
+          },
+          boxShadow: {
+            soft: '0 18px 40px rgba(59, 130, 246, .12)',
+            softDark: '0 18px 40px rgba(15, 23, 42, .35)'
+          },
+          animation: {
+            float: 'float 7s ease-in-out infinite',
+            pulseSlow: 'pulseSlow 3s ease-in-out infinite'
+          },
+          keyframes: {
+            float: {
+              '0%,100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' }
+            },
+            pulseSlow: {
+              '0%,100%': { opacity: 0.7 },
+              '50%': { opacity: 1 }
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    .glass { backdrop-filter: blur(14px); background: rgba(255,255,255,.72); }
+    .dark .glass { background: rgba(2,6,23,.72); }
+    .reveal { opacity: 0; transform: translateY(28px); transition: all .8s ease; }
+    .reveal.show { opacity: 1; transform: translateY(0); }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 84px;
+      height: 4px;
+      border-radius: 999px;
+      margin-top: 14px;
+      background: linear-gradient(90deg, #60a5fa, #bfdbfe);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+
+  <!-- NAVBAR -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 dark:border-slate-800/80 glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4">
+      <a href="#home" class="font-black tracking-tight text-lg sm:text-xl text-primary-700 dark:text-primary-300">Carissa Portfolio</a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+        <a class="hover:text-primary-600 transition" href="#about">Tentang</a>
+        <a class="hover:text-primary-600 transition" href="#education">Pendidikan</a>
+        <a class="hover:text-primary-600 transition" href="#experience">Magang</a>
+        <a class="hover:text-primary-600 transition" href="#projects">Project</a>
+        <a class="hover:text-primary-600 transition" href="#contact">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="themeToggle" class="px-4 py-2 rounded-full bg-primary-600 text-white text-sm font-semibold shadow-soft hover:bg-primary-700 transition">
+          Dark Mode
+        </button>
+        <button id="mobileToggle" class="lg:hidden w-11 h-11 rounded-full border border-slate-300 dark:border-slate-700 flex items-center justify-center hover:border-primary-500 transition" aria-label="Buka menu">
+          <span class="text-xl">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col gap-3 text-sm font-medium">
+        <a class="py-2 hover:text-primary-600" href="#about">Tentang</a>
+        <a class="py-2 hover:text-primary-600" href="#education">Pendidikan</a>
+        <a class="py-2 hover:text-primary-600" href="#experience">Magang</a>
+        <a class="py-2 hover:text-primary-600" href="#projects">Project</a>
+        <a class="py-2 hover:text-primary-600" href="#contact">Kontak</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-24">
+    <!-- HERO -->
+    <section id="home" class="relative overflow-hidden">
+      <div class="absolute inset-0 -z-10">
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[48rem] h-[48rem] bg-primary-100/70 dark:bg-primary-900/20 blur-3xl rounded-full"></div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal">
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-100 text-primary-700 dark:bg-primary-900/40 dark:text-primary-200 text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-primary-500 animate-pulseSlow"></span>
+              Mahasiswa Sistem Informasi • Web Developer • Content Creator
+            </span>
+
+            <h1 class="mt-6 text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+              Carissa Putri Maharani
+            </h1>
+
+            <p class="mt-5 text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+              Saya adalah mahasiswa Sistem Informasi yang tertarik pada pengembangan web, mobile app, data, UI/UX, content creation, dan SEO. Saya senang membangun solusi digital yang rapi, responsif, dan bermanfaat.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#projects" class="px-5 py-3 rounded-xl bg-primary-600 text-white font-semibold shadow-soft hover:bg-primary-700 transition">Lihat Project</a>
+              <a href="Cv - Carissa Putri Maharani.pdf" download class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 font-semibold hover:border-primary-500 hover:text-primary-600 transition">Download CV</a>
+              <a href="https://www.linkedin.com/in/carissa-putri-maharani/" target="_blank" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 font-semibold hover:border-primary-500 hover:text-primary-600 transition">LinkedIn</a>
+              <a href="https://github.com/carissuy" target="_blank" class="px-5 py-3 rounded-xl border border-slate-300 dark:border-slate-700 font-semibold hover:border-primary-500 hover:text-primary-600 transition">GitHub</a>
+            </div>
+
+            <div class="mt-8 flex flex-wrap gap-5 text-sm text-slate-500 dark:text-slate-400">
+              <span>📍 Surakarta</span>
+              <span>✉️ carissaputrim@gmail.com</span>
+              <span>📱 +62 881-2432-531</span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="relative">
+              <div class="absolute inset-0 bg-primary-200/60 dark:bg-primary-900/25 blur-3xl rounded-full animate-float"></div>
+              <div class="relative p-6 sm:p-8 rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+                <div class="flex items-center justify-between gap-4 mb-6">
+                  <div>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Portfolio Profesional</p>
+                    <h2 class="text-2xl font-bold">Mahasiswa SI</h2>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-primary-100 dark:bg-primary-900/40 flex items-center justify-center text-2xl">✨</div>
+                </div>
+
+                <div class="overflow-hidden rounded-[1.75rem] border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
+                  <img src="profile.jpg" alt="Foto profil Carissa Putri Maharani" class="w-full h-[520px] object-cover object-top" />
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4 mt-5">
+                  <div class="rounded-2xl p-4 bg-slate-50 dark:bg-slate-800/70">
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Fokus</p>
+                    <p class="font-semibold mt-1">Web, Data, Mobile</p>
+                  </div>
+                  <div class="rounded-2xl p-4 bg-slate-50 dark:bg-slate-800/70">
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Tambahan</p>
+                    <p class="font-semibold mt-1">SEO & Content</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+<section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+  <div class="grid lg:grid-cols-5 gap-6">
+    <div class="lg:col-span-3 reveal">
+      <div class="rounded-[2rem] p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark h-full">
+        <h2 class="section-title text-2xl font-bold">Tentang Saya</h2>
+        <p class="mt-5 text-slate-600 dark:text-slate-300 leading-relaxed">
+          Saya adalah mahasiswa Sistem Informasi, memiliki pengalaman di bidang Multimedia. Perpaduan kedua bidang ini membuat saya terbiasa berpikir kreatif sekaligus logis, terutama dalam mengembangkan website, aplikasi, desain visual, dan konten digital.
+        </p>
+        <p class="mt-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+          Saya memiliki minat pada web development, mobile development, UI/UX, data analysis, content creation, dan SEO. Selain membangun project berbasis teknologi, saya juga terbiasa menggunakan CorelDRAW, Figma, Adobe Photoshop, Adobe Premiere, dan Adobe Flash untuk mendukung kebutuhan desain dan multimedia.
+        </p>
+
+        <div class="mt-7 grid sm:grid-cols-3 gap-4">
+          <div class="rounded-2xl p-4 bg-primary-50 dark:bg-primary-900/20">
+            <p class="text-sm text-slate-500 dark:text-slate-400">Latar Belakang</p>
+            <p class="font-semibold mt-1">Multimedia + SI</p>
+          </div>
+          <div class="rounded-2xl p-4 bg-primary-50 dark:bg-primary-900/20">
+            <p class="text-sm text-slate-500 dark:text-slate-400">Fokus</p>
+            <p class="font-semibold mt-1">Web & Mobile</p>
+          </div>
+          <div class="rounded-2xl p-4 bg-primary-50 dark:bg-primary-900/20">
+            <p class="text-sm text-slate-500 dark:text-slate-400">Pendukung</p>
+            <p class="font-semibold mt-1">Design & Editing</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-2 reveal">
+      <div class="rounded-[2rem] p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark h-full">
+        <h3 class="text-xl font-bold">Skill Utama</h3>
+        <div class="mt-5 space-y-4">
+          <div class="rounded-2xl p-4 bg-slate-50 dark:bg-slate-800/60">
+            <p class="font-semibold">Web Development</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">HTML, CSS, JavaScript, PHP, Laravel, MySQL</p>
+          </div>
+          <div class="rounded-2xl p-4 bg-slate-50 dark:bg-slate-800/60">
+            <p class="font-semibold">Multimedia</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">CorelDRAW, Figma, Photoshop, Premiere, Flash</p>
+          </div>
+          <div class="rounded-2xl p-4 bg-slate-50 dark:bg-slate-800/60">
+            <p class="font-semibold">Content & SEO</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Copywriting, optimasi artikel, visual content</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- EDUCATION -->
+<section id="education" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+  <div class="reveal rounded-[2rem] p-8 sm:p-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+    <h2 class="section-title text-2xl font-bold">Riwayat Pendidikan</h2>
+
+    <div class="mt-8 grid lg:grid-cols-2 gap-6">
+      <div class="space-y-5">
+        <div class="flex gap-4 p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60">
+          <div class="w-12 h-12 rounded-2xl bg-primary-100 dark:bg-primary-900/40 flex items-center justify-center text-primary-700 dark:text-primary-200 font-bold">01</div>
+          <div>
+            <p class="text-sm text-primary-600 font-semibold">2020 - 2023</p>
+            <h3 class="font-bold text-lg">SMK Negeri 3 Surakarta</h3>
+            <p class="text-slate-600 dark:text-slate-300">Jurusan Multimedia</p>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+              Mempelajari desain grafis, editing video, fotografi, animasi, dan produksi konten digital.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60">
+          <div class="w-12 h-12 rounded-2xl bg-primary-100 dark:bg-primary-900/40 flex items-center justify-center text-primary-700 dark:text-primary-200 font-bold">02</div>
+          <div>
+            <p class="text-sm text-primary-600 font-semibold">2023 - Sekarang</p>
+            <h3 class="font-bold text-lg">Universitas Duta Bangsa Surakarta</h3>
+            <p class="text-slate-600 dark:text-slate-300">Bachelor of Information Systems</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60">
+          <div class="w-12 h-12 rounded-2xl bg-primary-100 dark:bg-primary-900/40 flex items-center justify-center text-primary-700 dark:text-primary-200 font-bold">03</div>
+          <div>
+            <p class="text-sm text-primary-600 font-semibold">Sertifikat & Prestasi</p>
+            <h3 class="font-bold text-lg">Best Presenter</h3>
+            <p class="text-slate-600 dark:text-slate-300">Lomba Karya Tulis Ilmiah Nasional Tahun 2026.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="rounded-2xl p-5 bg-slate-50 dark:bg-slate-800/60">
+          <h4 class="font-semibold">Publikasi</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Memiliki publikasi ilmiah dan karya bertema sistem informasi serta inovasi digital.</p>
+        </div>
+        <div class="rounded-2xl p-5 bg-slate-50 dark:bg-slate-800/60">
+          <h4 class="font-semibold">Tools</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">VS Code, MySQL, Laravel, GitHub, Python, Flutter, Figma, Android Studio.</p>
+        </div>
+        <div class="rounded-2xl p-5 bg-slate-50 dark:bg-slate-800/60">
+          <h4 class="font-semibold">Minat Karier</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Web Developer, Mobile Developer, Data Analyst, dan UI/UX support.</p>
+        </div>
+        <div class="rounded-2xl p-5 bg-slate-50 dark:bg-slate-800/60">
+          <h4 class="font-semibold">Keahlian Tambahan</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Content creator, SEO editor, fotografi, videografi, dan editing visual.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILL -->
+<section id="skills" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+  <div class="reveal rounded-[2rem] p-8 sm:p-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+    <h2 class="section-title text-2xl font-bold">Skill</h2>
+
+    <div class="mt-8 grid lg:grid-cols-2 gap-8">
+      <div class="space-y-5">
+        <div>
+          <div class="flex justify-between text-sm mb-2"><span>HTML / CSS / JavaScript</span><span>90%</span></div>
+          <div class="h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-[90%] rounded-full bg-primary-600"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm mb-2"><span>PHP / MySQL / Laravel</span><span>86%</span></div>
+          <div class="h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-[86%] rounded-full bg-primary-600"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm mb-2"><span>Python</span><span>80%</span></div>
+          <div class="h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-[80%] rounded-full bg-primary-600"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm mb-2"><span>Editing & SEO</span><span>88%</span></div>
+          <div class="h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"><div class="h-full w-[88%] rounded-full bg-primary-600"></div></div>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="rounded-2xl p-5 bg-primary-50 dark:bg-primary-900/20">
+          <h4 class="font-semibold">CorelDRAW</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Desain grafis dan layout visual.</p>
+        </div>
+        <div class="rounded-2xl p-5 bg-primary-50 dark:bg-primary-900/20">
+          <h4 class="font-semibold">Adobe Premiere</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Editing video dan konten multimedia.</p>
+        </div>
+        <div class="rounded-2xl p-5 bg-primary-50 dark:bg-primary-900/20">
+          <h4 class="font-semibold">Adobe Photoshop</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Editing foto, manipulasi gambar, dan desain poster.</p>
+        </div>
+        <div class="rounded-2xl p-5 bg-primary-50 dark:bg-primary-900/20">
+          <h4 class="font-semibold">Figma</h4>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Design system dan prototyping.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- EXPERIENCE -->
+<section id="experience" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+  <div class="reveal rounded-[2rem] p-8 sm:p-10 bg-gradient-to-br from-primary-600 to-primary-800 text-white shadow-soft">
+    <h2 class="section-title text-2xl font-bold before:bg-white">Pengalaman Magang & Kerja</h2>
+
+    <div class="mt-8 grid lg:grid-cols-2 gap-6">
+      <article class="rounded-[1.5rem] p-6 bg-white/10 border border-white/10">
+        <p class="text-sm opacity-90">Digimizu Digital Management</p>
+        <h3 class="mt-1 text-xl font-bold">Content Creator / SEO Editor</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed text-white/90">
+          <li>• Membuat konten digital untuk kebutuhan branding dan sosial media.</li>
+          <li>• Mengoptimasi artikel agar lebih mudah ditemukan di mesin pencari.</li>
+          <li>• Menggabungkan kreativitas visual dengan strategi konten yang efektif.</li>
+        </ul>
+      </article>
+
+      <article class="rounded-[1.5rem] p-6 bg-white/10 border border-white/10">
+        <p class="text-sm opacity-90">Freelance Mobile App Developer</p>
+        <h3 class="mt-1 text-xl font-bold">Universitas Duta Bangsa Surakarta</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed text-white/90">
+          <li>• Mengembangkan aplikasi responsif menggunakan Flutter dan MySQL.</li>
+          <li>• Melakukan debugging, testing, dan perbaikan antarmuka aplikasi.</li>
+          <li>• Membuat UI yang bersih agar mudah digunakan oleh pengguna.</li>
+        </ul>
+      </article>
+
+      <article class="rounded-[1.5rem] p-6 bg-white/10 border border-white/10">
+        <p class="text-sm opacity-90">SMK Negeri 3 Surakarta</p>
+        <h3 class="mt-1 text-xl font-bold">Multimedia & Design Support</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed text-white/90">
+          <li>• Membuat desain grafis dan konten visual menggunakan CorelDRAW dan Photoshop.</li>
+          <li>• Melakukan editing video dengan Adobe Premiere untuk kebutuhan presentasi dan konten.</li>
+          <li>• Mengelola materi multimedia untuk mendukung kegiatan sekolah dan tugas proyek.</li>
+        </ul>
+      </article>
+
+      <article class="rounded-[1.5rem] p-6 bg-white/10 border border-white/10">
+        <p class="text-sm opacity-90">Project Akademik</p>
+        <h3 class="mt-1 text-xl font-bold">Web, Data, dan Sistem Informasi</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed text-white/90">
+          <li>• Mengerjakan website sekolah, marketplace PHP, dan aplikasi to-do list.</li>
+          <li>• Mengembangkan sistem kasir dan data warehouse untuk kebutuhan analisis.</li>
+          <li>• Menerapkan kombinasi logika sistem informasi dan desain visual yang rapi.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <!-- PROJECTS -->
+   <!-- PROJECTS -->
+<section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+  <div class="reveal mb-7">
+    <h2 class="section-title text-2xl font-bold">Galeri Project</h2>
+    <p class="mt-4 text-slate-600 dark:text-slate-300 max-w-3xl">
+      Kumpulan project yang menunjukkan perpaduan kemampuan Sistem Informasi, web development, dan multimedia.
+    </p>
+  </div>
+
+  <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+    <article class="reveal group overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1400&q=80" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Website sekolah" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent"></div>
+        <div class="absolute left-4 top-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-slate-900">Web Development</span>
+        </div>
+      </div>
+      <div class="p-6">
+        <h3 class="text-lg font-bold">Website SMA Pelita Nusantara</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Website sekolah dengan informasi akademik, berita, dan halaman PPDB yang rapi dan responsif.
+        </p>
+      </div>
+    </article>
+
+    <article class="reveal group overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1400&q=80" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Marketplace PHP" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent"></div>
+        <div class="absolute left-4 top-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-slate-900">PHP & MySQL</span>
+        </div>
+      </div>
+      <div class="p-6">
+        <h3 class="text-lg font-bold">Marketplace PHP & MySQL</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Marketplace dengan role admin, seller, buyer, CRUD produk, upload gambar, dan dashboard.
+        </p>
+      </div>
+    </article>
+
+    <article class="reveal group overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Data warehouse" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent"></div>
+        <div class="absolute left-4 top-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-slate-900">Data Warehouse</span>
+        </div>
+      </div>
+      <div class="p-6">
+        <h3 class="text-lg font-bold">Data Warehouse Rumah Sakit</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Pengolahan data untuk analisis dan membantu pengambilan keputusan lebih cepat.
+        </p>
+      </div>
+    </article>
+
+    <article class="reveal group overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1400&q=80" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="To do list app" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent"></div>
+        <div class="absolute left-4 top-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-slate-900">UI/UX</span>
+        </div>
+      </div>
+      <div class="p-6">
+        <h3 class="text-lg font-bold">Aplikasi To Do List – THRIVE</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Aplikasi manajemen tugas dengan desain modern, navigasi jelas, dan tampilan yang nyaman.
+        </p>
+      </div>
+    </article>
+
+    <article class="reveal group overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="SPK project" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent"></div>
+        <div class="absolute left-4 top-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-slate-900">SPK</span>
+        </div>
+      </div>
+      <div class="p-6">
+        <h3 class="text-lg font-bold">Sistem Pendukung Keputusan</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Project berbasis AHP, TOPSIS, SAW, dan PROMETHEE untuk proses penilaian dan rekomendasi.
+        </p>
+      </div>
+    </article>
+
+    <article class="reveal group overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=1400&q=80" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Mobile app" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent"></div>
+        <div class="absolute left-4 top-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-slate-900">Mobile App</span>
+        </div>
+      </div>
+      <div class="p-6">
+        <h3 class="text-lg font-bold">Aplikasi Sendiku Sehat</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Aplikasi kesehatan mobile dengan tampilan bersih, informatif, dan mudah digunakan.
+        </p>
+      </div>
+    </article>
+
+    <article class="reveal group overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+      <div class="relative h-56 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1529119368496-2dfda6ec2804?auto=format&fit=crop&w=1400&q=80" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" alt="Multimedia project" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent"></div>
+        <div class="absolute left-4 top-4">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/90 text-slate-900">Multimedia</span>
+        </div>
+      </div>
+      <div class="p-6">
+        <h3 class="text-lg font-bold">Desain & Konten Multimedia</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          Project desain visual, editing foto, video pendek, dan konten promosi menggunakan software multimedia.
+        </p>
+      </div>
+    </article>
+  </div>
+</section>
+
+    <!-- PUBLICATION & CERTIFICATE -->
+    <section id="extras" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid lg:grid-cols-2 gap-6">
+        <div class="reveal rounded-[2rem] p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+          <h2 class="section-title text-2xl font-bold">Sertifikat</h2>
+          <div class="mt-6 rounded-2xl p-5 bg-slate-50 dark:bg-slate-800/60">
+            <p class="font-semibold">Best Presenter</p>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Lomba Karya Tulis Ilmiah Nasional Tahun 2026.</p>
+          </div>
+          <div class="mt-4 rounded-2xl p-5 bg-slate-50 dark:bg-slate-800/60">
+            <p class="font-semibold">Kegiatan Akademik</p>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Aktif dalam kegiatan presentasi, pembuatan konten, dan pengembangan karya ilmiah.</p>
+          </div>
+        </div>
+
+        <div class="reveal rounded-[2rem] p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+          <h2 class="section-title text-2xl font-bold">Publikasi</h2>
+          <div class="mt-6 space-y-4">
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60">
+              <p class="font-semibold">Optimization of MSME Production and Marketing</p>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">(Blangkon KSA Case Study)</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60">
+              <p class="font-semibold">Implementation of Conversational AI Agent for MSMEs in Indonesia</p>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Karya publikasi bertema inovasi digital dan penerapan AI.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 pb-20">
+      <div class="grid lg:grid-cols-2 gap-6">
+        <div class="reveal rounded-[2rem] p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-soft dark:shadow-softDark">
+          <h2 class="section-title text-2xl font-bold">Kontak</h2>
+          <p class="mt-4 text-slate-600 dark:text-slate-300">Silakan hubungi saya melalui form berikut atau langsung melalui sosial media.</p>
+
+          <form class="mt-6 space-y-4" onsubmit="event.preventDefault(); alert('Pesan berhasil dikirim (demo). Hubungkan ke backend/email service untuk produksi.');">
+            <input type="text" placeholder="Nama" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 outline-none focus:ring-2 focus:ring-primary-400" required>
+            <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 outline-none focus:ring-2 focus:ring-primary-400" required>
+            <textarea rows="5" placeholder="Pesan" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 outline-none focus:ring-2 focus:ring-primary-400" required></textarea>
+            <button type="submit" class="px-5 py-3 rounded-xl bg-primary-600 text-white font-semibold shadow-soft hover:bg-primary-700 transition">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <div class="reveal rounded-[2rem] p-8 text-white bg-gradient-to-br from-primary-600 to-primary-800 shadow-soft">
+          <h3 class="text-2xl font-bold">Sosial Media</h3>
+          <div class="mt-6 space-y-4">
+            <a href="https://www.linkedin.com/in/carissa-putri-maharani/" target="_blank" class="block p-4 rounded-2xl bg-white/10 hover:bg-white/15 transition">LinkedIn: carissa-putri-maharani</a>
+            <a href="https://github.com/carissuy" target="_blank" class="block p-4 rounded-2xl bg-white/10 hover:bg-white/15 transition">GitHub: carissuy</a>
+            <a href="https://www.instagram.com/carissapoetri/" target="_blank" class="block p-4 rounded-2xl bg-white/10 hover:bg-white/15 transition">Instagram: carissapoetri</a>
+            <div class="p-4 rounded-2xl bg-white/10">
+              <p>Email: carissaputrim@gmail.com</p>
+              <p class="mt-1">WhatsApp: +62 881-2432-531</p>
+              <p class="mt-1">Lokasi: Surakarta</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-500 dark:text-slate-400 flex flex-col sm:flex-row gap-2 justify-between">
+      <p>© 2026 Carissa Putri Maharani. All rights reserved.</p>
+      <p>Dibuat dengan HTML, CSS, dan JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
